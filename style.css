@@ -1,0 +1,587 @@
+:root {
+    --color-bg-primary: #0f0f0f;
+    --color-bg-secondary: #121212;
+    --color-bg-tertiary: #1a1a1a;
+    --color-accent: #c6a75e;
+    --color-accent-light: #d8c9a3;
+    --color-text-primary: #f5f5f5;
+    --color-text-secondary: #a8a8a8;
+    --color-text-muted: #6b6b6b;
+
+    --font-heading: 'Cormorant Garamond', Georgia, serif;
+    --font-body: 'Raleway', 'Helvetica Neue', sans-serif;
+
+    --container-max: 1200px;
+    --transition-smooth: 0.3s ease;
+    --transition-slow: 0.5s ease;
+}
+
+*,
+*::before,
+*::after {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    font-size: 16px;
+}
+
+body {
+    font-family: var(--font-body);
+    font-weight: 300;
+    background-color: var(--color-bg-primary);
+    color: var(--color-text-primary);
+    line-height: 1.8;
+    overflow-x: hidden;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+    transition: var(--transition-smooth);
+}
+
+.container {
+    max-width: var(--container-max);
+    margin: 0 auto;
+    padding: 0 40px;
+}
+
+.header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 1000;
+    background: linear-gradient(to bottom, rgba(15, 15, 15, 0.98), rgba(15, 15, 15, 0.95));
+    backdrop-filter: blur(10px);
+    border-bottom: 1px solid rgba(198, 167, 94, 0.1);
+}
+
+.header-container {
+    max-width: var(--container-max);
+    margin: 0 auto;
+    padding: 20px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-family: var(--font-heading);
+    font-size: 1.5rem;
+    font-weight: 400;
+    letter-spacing: 0.15em;
+    color: var(--color-text-primary);
+    text-transform: uppercase;
+}
+
+.logo:hover {
+    color: var(--color-accent);
+}
+
+.nav {
+    display: flex;
+    gap: 40px;
+}
+
+.nav-link {
+    font-size: 0.85rem;
+    font-weight: 400;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--color-text-secondary);
+    position: relative;
+    padding-bottom: 4px;
+}
+
+.nav-link::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 0;
+    height: 1px;
+    background-color: var(--color-accent);
+    transition: width var(--transition-smooth);
+}
+
+.nav-link:hover {
+    color: var(--color-text-primary);
+}
+
+.nav-link:hover::after {
+    width: 100%;
+}
+
+.hero {
+    position: relative;
+    height: 100vh;
+    min-height: 700px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    background-image: url('https://upload.wikimedia.org/wikipedia/commons/thumb/e/ea/Van_Gogh_-_Starry_Night_-_Google_Art_Project.jpg/1920px-Van_Gogh_-_Starry_Night_-_Google_Art_Project.jpg');
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+}
+
+.hero-overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(to bottom,
+            rgba(15, 15, 15, 0.5) 0%,
+            rgba(15, 15, 15, 0.75) 50%,
+            rgba(15, 15, 15, 0.90) 100%);
+}
+
+.hero-content {
+    position: relative;
+    z-index: 1;
+    max-width: 800px;
+    padding: 0 40px;
+    animation: fadeInUp 1.2s ease-out;
+}
+
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(40px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.hero-title {
+    font-family: var(--font-heading);
+    font-size: clamp(2.5rem, 6vw, 4.5rem);
+    font-weight: 300;
+    letter-spacing: 0.12em;
+    line-height: 1.2;
+    margin-bottom: 30px;
+    color: var(--color-text-primary);
+}
+
+.hero-subtitle {
+    font-size: 1.1rem;
+    font-weight: 300;
+    letter-spacing: 0.05em;
+    color: var(--color-text-secondary);
+    margin-bottom: 50px;
+    line-height: 1.9;
+}
+
+.btn-hero {
+    display: inline-block;
+    padding: 18px 50px;
+    font-family: var(--font-body);
+    font-size: 0.85rem;
+    font-weight: 500;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--color-accent);
+    background: transparent;
+    border: 1px solid var(--color-accent);
+    transition: var(--transition-smooth);
+}
+
+.btn-hero:hover {
+    background-color: var(--color-accent);
+    color: var(--color-bg-primary);
+}
+
+.section-header {
+    text-align: center;
+    margin-bottom: 80px;
+}
+
+.section-title {
+    font-family: var(--font-heading);
+    font-size: clamp(2rem, 4vw, 3rem);
+    font-weight: 400;
+    letter-spacing: 0.1em;
+    margin-bottom: 25px;
+    color: var(--color-text-primary);
+}
+
+.section-subtitle {
+    font-size: 1rem;
+    color: var(--color-text-secondary);
+    max-width: 500px;
+    margin: 20px auto 0;
+    line-height: 1.8;
+}
+
+.divider {
+    width: 80px;
+    height: 1px;
+    background-color: var(--color-accent);
+    margin: 0 auto;
+}
+
+.collection {
+    background-color: var(--color-bg-secondary);
+    padding: 120px 0;
+}
+
+.painting {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 80px;
+    align-items: center;
+    margin-bottom: 120px;
+    opacity: 0;
+    animation: fadeIn 0.8s ease-out forwards;
+}
+
+.painting:last-child {
+    margin-bottom: 0;
+}
+
+@keyframes fadeIn {
+    to {
+        opacity: 1;
+    }
+}
+
+.painting:nth-child(2) {
+    animation-delay: 0.1s;
+}
+
+.painting:nth-child(3) {
+    animation-delay: 0.2s;
+}
+
+.painting:nth-child(4) {
+    animation-delay: 0.3s;
+}
+
+.painting:nth-child(5) {
+    animation-delay: 0.4s;
+}
+
+.painting:nth-child(6) {
+    animation-delay: 0.5s;
+}
+
+.painting-right {
+    direction: rtl;
+}
+
+.painting-right>* {
+    direction: ltr;
+}
+
+.painting-image {
+    position: relative;
+    overflow: hidden;
+    background-color: var(--color-bg-tertiary);
+}
+
+.painting-image::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    border: 1px solid rgba(198, 167, 94, 0.2);
+    pointer-events: none;
+    z-index: 1;
+    transition: var(--transition-smooth);
+}
+
+.painting-image:hover::before {
+    border-color: rgba(198, 167, 94, 0.5);
+}
+
+.painting-image img {
+    width: 100%;
+    height: auto;
+    transition: transform var(--transition-slow);
+}
+
+.painting-image:hover img {
+    transform: scale(1.05);
+}
+
+.painting-content {
+    padding: 20px 0;
+}
+
+.painting-year {
+    display: inline-block;
+    font-size: 0.8rem;
+    font-weight: 500;
+    letter-spacing: 0.15em;
+    color: var(--color-accent);
+    margin-bottom: 15px;
+}
+
+.painting-title {
+    font-family: var(--font-heading);
+    font-size: clamp(1.8rem, 3vw, 2.5rem);
+    font-weight: 400;
+    letter-spacing: 0.05em;
+    margin-bottom: 15px;
+    line-height: 1.3;
+}
+
+.painting-artist {
+    font-size: 1.1rem;
+    font-weight: 400;
+    color: var(--color-text-secondary);
+    margin-bottom: 8px;
+}
+
+.painting-location {
+    font-size: 0.9rem;
+    color: var(--color-text-muted);
+    margin-bottom: 25px;
+    font-style: italic;
+}
+
+.painting-description {
+    font-size: 1rem;
+    color: var(--color-text-secondary);
+    line-height: 1.9;
+}
+
+.artists {
+    background-color: var(--color-bg-tertiary);
+    padding: 120px 0;
+}
+
+.artists-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 40px;
+}
+
+.artist-card {
+    text-align: center;
+    padding: 40px 25px;
+    background-color: var(--color-bg-secondary);
+    border: 1px solid transparent;
+    transition: var(--transition-smooth);
+}
+
+.artist-card:hover {
+    border-color: rgba(198, 167, 94, 0.3);
+    box-shadow: 0 0 40px rgba(198, 167, 94, 0.1);
+}
+
+.artist-portrait {
+    width: 140px;
+    height: 140px;
+    margin: 0 auto 25px;
+    border-radius: 50%;
+    overflow: hidden;
+    border: 2px solid rgba(198, 167, 94, 0.3);
+    transition: var(--transition-smooth);
+}
+
+.artist-card:hover .artist-portrait {
+    border-color: var(--color-accent);
+}
+
+.artist-portrait img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    filter: grayscale(30%);
+    transition: var(--transition-smooth);
+}
+
+.artist-card:hover .artist-portrait img {
+    filter: grayscale(0%);
+}
+
+.artist-name {
+    font-family: var(--font-heading);
+    font-size: 1.4rem;
+    font-weight: 400;
+    letter-spacing: 0.05em;
+    margin-bottom: 8px;
+}
+
+.artist-years {
+    font-size: 0.85rem;
+    color: var(--color-accent);
+    margin-bottom: 20px;
+    letter-spacing: 0.1em;
+}
+
+.artist-bio {
+    font-size: 0.9rem;
+    color: var(--color-text-secondary);
+    line-height: 1.7;
+}
+
+.museums {
+    background-color: var(--color-bg-secondary);
+    padding: 120px 0;
+}
+
+.museums-stack {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+.museum-banner {
+    position: relative;
+    height: 350px;
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+}
+
+.museum-overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(to right,
+            rgba(15, 15, 15, 0.9) 0%,
+            rgba(15, 15, 15, 0.7) 50%,
+            rgba(15, 15, 15, 0.9) 100%);
+    transition: var(--transition-slow);
+}
+
+.museum-banner:hover .museum-overlay {
+    background: linear-gradient(to right,
+            rgba(15, 15, 15, 0.85) 0%,
+            rgba(15, 15, 15, 0.6) 50%,
+            rgba(15, 15, 15, 0.85) 100%);
+}
+
+.museum-content {
+    position: relative;
+    z-index: 1;
+    text-align: center;
+    padding: 40px;
+    max-width: 600px;
+}
+
+.museum-name {
+    font-family: var(--font-heading);
+    font-size: clamp(1.8rem, 3vw, 2.5rem);
+    font-weight: 400;
+    letter-spacing: 0.1em;
+    margin-bottom: 10px;
+}
+
+.museum-location {
+    font-size: 0.9rem;
+    color: var(--color-accent);
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    margin-bottom: 20px;
+}
+
+.museum-tagline {
+    font-size: 1rem;
+    color: var(--color-text-secondary);
+    line-height: 1.8;
+}
+
+.contact {
+    background-color: var(--color-bg-tertiary);
+    padding: 120px 0;
+}
+
+.contact-form {
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+.form-group {
+    margin-bottom: 35px;
+}
+
+.form-label {
+    display: block;
+    font-size: 0.8rem;
+    font-weight: 500;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    color: var(--color-text-secondary);
+    margin-bottom: 12px;
+}
+
+.form-input,
+.form-textarea {
+    width: 100%;
+    padding: 18px 20px;
+    font-family: var(--font-body);
+    font-size: 1rem;
+    font-weight: 300;
+    color: var(--color-text-primary);
+    background-color: transparent;
+    border: 1px solid rgba(198, 167, 94, 0.3);
+    outline: none;
+    transition: var(--transition-smooth);
+}
+
+.form-input::placeholder,
+.form-textarea::placeholder {
+    color: var(--color-text-muted);
+}
+
+.form-input:focus,
+.form-textarea:focus {
+    border-color: var(--color-accent);
+    box-shadow: 0 0 20px rgba(198, 167, 94, 0.15);
+}
+
+.form-textarea {
+    resize: vertical;
+    min-height: 150px;
+}
+
+.btn-submit {
+    display: block;
+    width: 100%;
+    padding: 20px 50px;
+    font-family: var(--font-body);
+    font-size: 0.85rem;
+    font-weight: 500;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--color-accent);
+    background: transparent;
+    border: 1px solid var(--color-accent);
+    cursor: pointer;
+    transition: var(--transition-smooth);
+}
+
+.btn-submit:hover {
+    background-color: var(--color-accent);
+    color: var(--color-bg-primary);
+}
+
+.footer {
+    background-color: var(--color-bg-primary);
+    padding: 50px 0;
+    border-top: 1px solid rgba(198, 167, 94, 0.2);
+}
+
+.footer-text {
+    text-align: center;
+    font-size: 0.85rem;
+    color: var(--color-text-muted);
+    letter-spacing: 0.1em;
+}

@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Midnight Gallery</title>
+    <link rel="stylesheet" href="style.css">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,400&family=Raleway:wght@300;400;500&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+
+    <header class="header">
+        <div class="header-container">
+            <a href="#home" class="logo">The Midnight Gallery</a>
+            <nav class="nav">
+                <a href="#home" class="nav-link">Home</a>
+                <a href="#collection" class="nav-link">Collection</a>
+                <a href="#artists" class="nav-link">Artists</a>
+                <a href="#museums" class="nav-link">Museums</a>
+                <a href="#contact" class="nav-link">Contact</a>
+            </nav>
+        </div>
+    </header>
+
+    <section id="home" class="hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1 class="hero-title">Where Masterpieces Live Forever</h1>
+            <p class="hero-subtitle">A curated archive of the world's most celebrated paintings.</p>
+            <a href="#collection" class="btn-hero">Explore the Collection</a>
+        </div>
+    </section>
+
+    <section id="collection" class="collection">
+        <div class="container">
+            <header class="section-header">
+                <h2 class="section-title">Featured Masterpieces</h2>
+                <div class="divider"></div>
+            </header>
+
+            <article class="painting painting-left">
+                <div class="painting-image">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ec/Mona_Lisa%2C_by_Leonardo_da_Vinci%2C_from_C2RMF_retouched.jpg/800px-Mona_Lisa%2C_by_Leonardo_da_Vinci%2C_from_C2RMF_retouched.jpg"
+                        alt="Mona Lisa">
+                </div>
+                <div class="painting-content">
+                    <span class="painting-year">1503</span>
+                    <h3 class="painting-title">Mona Lisa</h3>
+                    <p class="painting-artist">Leonardo Da Vinci</p>
+                    <p class="painting-museum">Louvre Museum, Paris</p>
+                    <p class="painting-description">A Renaissance portrait renowned for its enigmatic expression and
+                        masterful sfumato technique. The subtle smile and atmospheric depth make it one of the most
+                        studied works in art history.</p>
+                </div>
+            </article>
+
+            <article class="painting painting-right">
+                <div class="painting-image">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ea/Van_Gogh_-_Starry_Night_-_Google_Art_Project.jpg/1280px-Van_Gogh_-_Starry_Night_-_Google_Art_Project.jpg"
+                        alt="The Starry Night">
+                </div>
+                <div class="painting-content">
+                    <span class="painting-year">1889</span>
+                    <h3 class="painting-title">The Starry Night</h3>
+                    <p class="painting-artist">Vincent Van Gogh</p>
+                    <p class="painting-location">Museum of Modern Art (MoMA), New York</p>
+                    <p class="painting-description">A dramatic interpretation of the night sky painted from memory,
+                        capturing movement, emotion, and turbulence through expressive brushstrokes and vibrant blues.
+                    </p>
+                </div>
+            </article>
+
+            <article class="painting painting-left">
+                <div class="painting-image">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/48/The_Last_Supper_-_Leonardo_Da_Vinci_-_High_Resolution_32x16.jpg/1280px-The_Last_Supper_-_Leonardo_Da_Vinci_-_High_Resolution_32x16.jpg"
+                        alt="The Last Supper by Leonardo da Vinci">
+                </div>
+                <div class="painting-content">
+                    <span class="painting-year">1498</span>
+                    <h3 class="painting-title">The Last Supper</h3>
+                    <p class="painting-artist">Leonardo da Vinci</p>
+                    <p class="painting-location">Santa Maria delle Grazie, Milan</p>
+                    <p class="painting-description">A monumental mural representing the moment Jesus announces betrayal.
+                        The composition's symmetry and perspective revolutionized Renaissance art.</p>
+                </div>
+            </article>
+
+            <article class="painting painting-right">
+                <div class="painting-image">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0f/1665_Girl_with_a_Pearl_Earring.jpg/800px-1665_Girl_with_a_Pearl_Earring.jpg"
+                        alt="Girl with a Pearl Earring by Johannes Vermeer">
+                </div>
+                <div class="painting-content">
+                    <span class="painting-year">1665</span>
+                    <h3 class="painting-title">Girl with a Pearl Earring</h3>
+                    <p class="painting-artist">Johannes Vermeer</p>
+                    <p class="painting-location">Mauritshuis, The Hague</p>
+                    <p class="painting-description">Often called the "Dutch Mona Lisa," this intimate portrait is
+                        admired for its luminous pearl and delicate use of light.</p>
+                </div>
+            </article>
+
+            <article class="painting painting-left">
+                <div class="painting-image">
+                    <img src="https://upload.wikimedia.org/wikipedia/en/d/dd/The_Persistence_of_Memory.jpg"
+                        alt="The Persistence of Memory by Salvador Dalí">
+                </div>
+                <div class="painting-content">
+                    <span class="painting-year">1931</span>
+                    <h3 class="painting-title">The Persistence of Memory</h3>
+                    <p class="painting-artist">Salvador Dalí</p>
+                    <p class="painting-location">Museum of Modern Art (MoMA), New York</p>
+                    <p class="painting-description">A surreal masterpiece featuring melting clocks in a barren
+                        landscape, symbolizing the fluidity and distortion of time.</p>
+                </div>
+            </article>
+
+        </div>
+    </section>
+
+    <section id="artists" class="artists">
+        <div class="container">
+            <header class="section-header">
+                <h2 class="section-title">The Artists</h2>
+                <div class="divider"></div>
+            </header>
+
+            <div class="artists-grid">
+                <article class="artist-card">
+                    <div class="artist-portrait">
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/ba/Leonardo_self.jpg/800px-Leonardo_self.jpg"
+                            alt="Leonardo Da Vinci">
+                    </div>
+                    <h3 class="artist-name">Leonardo Da Vinci</h3>
+                    <p class="artist-years">1452 - 1519</p>
+                    <p class="artist-bio">The quintessential Renaissance polymath whose insatiable curiosity and
+                        inventive imagination produced masterpieces that define artistic perfection.</p>
+                </article>
+
+                <article class="artist-card">
+                    <div class="artist-portrait">
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/Vincent_van_Gogh_-_Self-Portrait_-_Google_Art_Project_%28454045%29.jpg/800px-Vincent_van_Gogh_-_Self-Portrait_-_Google_Art_Project_%28454045%29.jpg"
+                            alt="Vincent van Gogh">
+                    </div>
+                    <h3 class="artist-name">Vincent van Gogh</h3>
+                    <p class="artist-years">1853 - 1890</p>
+                    <p class="artist-bio">A Post-Impressionist visionary who transformed personal anguish into bold,
+                        emotionally charged canvases that now hang in the world's greatest museums.</p>
+                </article>
+
+                <article class="artist-card">
+                    <div class="artist-portrait">
+                        <img src="data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wCEAAkGBxITEhUSEhIVFRUXFRUVFRcVFRUVFRUVFRUXFxUVFRUYHSggGBolHRUVITEhJSkrLi4uFx8zODMtNygtLisBCgoKDg0OGBAQFysdHR0tLSstLS0rLSstLSstLS0tLS0tLS0tLS0rLSstLTctLS0tKzcrKy0tNys3LTcrKystLf/AABEIAOEA4QMBIgACEQEDEQH/xAAbAAACAwEBAQAAAAAAAAAAAAACAwABBAUGB//EADQQAAICAQIEBQIGAQMFAAAAAAABAhEDBCEFEjFBIlFhcYETMgaRobHB0UIUFWIjNFLw8f/EABkBAAMBAQEAAAAAAAAAAAAAAAABAgMEBf/EACERAQEAAgIDAAMBAQAAAAAAAAABAhEDIQQSMSJBYVEy/9oADAMBAAIRAxEAPwDx8ImiEQIrcbFHLXQJL0GcgCYxJk04FwL5S2Rga6IwLIBCSGRSE0HF0KnDNiOYhSsNk6XKZ7iWi3IjDR+yRfkXOVJsnOjJrMvhZcm6m5M+TUt9xLkZ5TIpWdMxYXIf12ujOppdRzLfqjjRi26R0tJClQs5NDG3bZYJVl2YtBASLTKbCBVkcSJljIlxF8u6NVbA1Q5QqvQgfMQZJGA2MAMRpSMbVSBUAuUjLbJUGimiwkrGCZRC5RjginJLuGyByl8gUs0a6oyZ9fFdGOS0bkaXSFPIYJ8R9AP9w9P1LnHU3OOlzgSkc98Q9BWTVSfcqcdK5t8tQl3ImpJ9zmJBK10L9E+xOox1MpWOy4+4qBcRWrQrr7mxKjJousvg3RRln9aY/F2EiUUiFIymRkaGEsuIAcWMjGgWSyMAvYhVFjIWE0Mzad7mtIwyaRVFyiDJbhiNUYmPiOr5PDHqzccriuC3zf8AqL45Ll2nLeunNzazI1XM0ZJZH6mjLCtxMo3ujqkjC7BDKxkWVDA7thyiMKsiYNksAuxkWBjjZojGhAO9joIW8qQUdUl2sKY8nkZXsFknbt/kDjhzSANughUb8zYkDjjSoYjHK7rSfEKZbI0SakFZSI0ADJERZaGS0U2WgcjHCDzELpllAzAa0ZcKNKZz5NFhIUpBWIbWxeaNomWaW5yc2uk3S2ReGFpZZaZs3VryYqO3QucgVI65GFoZZGV9YGTBig0RyUWupFGPd2L5C3jXdgZv1V0igHb7gyydkqA5hBJJjIR7srHFvZIf9CXSmG4NEtts6Wkw0vUwxxbnQ0c+zJyvSpO2pIiRaIZLRoiLZQghCUFFAAUXQU0ihhBWVjUJzFQjvqogjm9P3KLJthEakDhVKi5To5a1VVC8uSgZ5e7OVqdQ5OuxpjhtGWQ9Zq+bbsZUDQUtkdEmmVuwyAbC5e76lNDILKobKNbsTJtgFuVdOvmAXHGzo6HQ3u+grlIcm2GGFvsbdNwxvrZ6DQ6DFa55xivLzPWafLpIRpOL26HLn5GvkdGHDv68bo+Eye0YM3ZuB5IxuW3oeh/3KKfhVLcw6zijl9zVHJebO10TjxkeR1mm8l7rzM2P0O9kyY5vZ7nCSrJJep2cWdynbn5MdNUWEVBBqJVQiQSRIoJIQBIgckBIAplBJkGFUKzodFi8w4QLIFRC9jTdiiYOI6vlaSR0cXQTmwJrdJnPjZL2vL44c9U31IpJnUz6CElsuV+n8o5s9HOLrlb9UdGOUrGykSyb7BYE31G6XA2+jv26HRx8MV3Lf0Ww7nIJLXKeF3uC5V0N3EdNGL2/cwTiPG7mys0XK5AqJpxwpCktxjTocP0sWrZ0K9aV0kiuE6GeX7VsegxfheWzldezOTk5JL3XThi5suG46TnPxPfl2tL2uwsLUU/I62h/DiwzeWPO20+qtKwuGcAnkyJuPhu3eyOa5zK626Jjqb008M4FPLpnmj927ivOjyOq1vK/FaS67W7Pt+i00YY1GKpLaux83/FfBF9dz5fDJ2/K+4YXHG9/tPeXxytO4TiuVPdWrVP32PLauf8A1ZP/AJHuNNpVGPQ8NxKHLmmv+TNvFsud0jnlmMdLA7Q1mPQPb0Nrib5fWEAgrLUSqEFNgMsiAIigolsAEXlGWLmVCVRYNEGG7FIY0Lwx2GSRz1qrlQXKUg3IWy0pY0RsiYHMOE52q07lOhWp0dUdaMHzW+4Goxt7fJpOTXQ9XGliadGfIrZ1s/KlXfuc2cdzbHLaLH0v8IYoRgtl03PVZMnQ+cfh/XSil5HtNDm52ebyY2WurCyw7LK7TCwa6OOoLdt16e4zV4Ntl2dnO0PCJTuU247eH0MNWV0yzT0s9dGMbbVV50eL45xn60uSMaVqt76GTj3AMnilLUKdLww3V/F1ZysKcZR+p1q4vz7bmmuvrOSSuriPCfiP/uJ15r9j3SyKrPnvFcvNmm/+Rv4c/Os/Kv4yOhwuPhNtHD0uplDo9jt4MnMkzqzll25ZQ0U0OigZIjZ6IKaGuJTiPYAkEkXy0XIYA0KkMYGQcIXKUVzMsomyATF4mOijlrZcEXKJVg2EKoBGW4cmzLLJWxcTPrS83n07GPUar1FTm7MuWNsvHCHcgTz7l4o22/gQ4l4p06s2110yep4HvGj2HCp8h4Lhup5Op6bR8TT2ODlxvs6cLNPW5NbGtzhcU4/lb5MK2pR9b8xCySlzcr2Zghjnb5V+ZlprLAZ/9SvFJRT7py8T9zE82SW0kn5b9P0G63Hn/wA7pe9CtBgm029v6DWpu6a+0vWl5crhCTfVJ0eJbtt/J6fj2eoNPvsjy6O7xcdY2/64fIvejYbne4fB8is4eHZpnotNNNKjTlvTLEyKI0HBFTOdqUKbDZUioQZFSI2U2WRcmDMkmUypCpf1CFlF6S3QY9SEIamclbjlIpAWGg0mroxZ8T69jdjFamG3WipdUmGMANRSRWTJXcXNxa36msnY30yTyCKtj8kEBp9nZrvpGt1v0+OTSp/odHT5ZR2atemwXDlFrZmz6CfT5OLPl71Y78eGWNGl1TX2ttV0/wAl/Zs0/GoR3b8Xqv4OZqMTSuO1Iw/6nqpRi35tW/zM5Zku+Pf1Xf1/HuZOq/Q5S1lJ7mfI8csb2UJpXa6P0aMOeMvptt9uxWPHjWOfth0w8V1n1JeiMkWKcgkehjJJqOG227dTS6ZSN2mjXS+pi4Ze51IQoxzvemknR0GSgENiYWrkKnsIch+Qz5GViAWSTKnIHmNYio0CwecqbKiaqyAX6kLS6cQuYCDJZyNxWMixCY1BS2dBlZoJqmYM/Eox2j4n+iOZPXZG752Xjx29ouUjZn0U3birSMEZ07lYUdZNdJyXs2asfEoyTjkimmq5opKS9fJmn5Y/05cb/GTU6hNbGeCs6uLhcZ/ZNS9OjXwdjBwSMY00m/czz8jDBvx+NlnXG4XJqR28OXfunfl5sVi4WvuTqn07mzGpRb5la23rb579jk5OTHL49Hj4LjNVdr7bfXy2OdrsW9o6Vrr0t35pr3M2uxV+/oRx3VXZ69OJkj77q/1NOtfgrz2F8Rg4tJr/ABT/ADti+IwpR61+x2496ebzXdrFg0LnfL/imzLGJ1FcYeHq1T9jnOJvjlba588JjJ/rdw3U8tLsdk85p4NtI9BzPYjknZYi5h0GZ3IbGRhk0xVNCZoa5bipMcFZ8iFsPIxUmbRnUiXIBEnLYqJq9iC6IWnbZjlsXzCcbGOjn012OL3A12qUYtJ+JqvYTqs/KqXU5WbPv5svHDfaLloTdC+cS52RzN2Z5EhfOXHJQA6MqNum4rkj0lfvuYU7IkRlhMvsa4Z5Y/K9dw3jUZeFxpvyppvptZ6nSQc4U4pVVX/SPlcJUen4F+JGqhlk+Xopd0vJ+aPP5vG9fywejweXv8c3pJcG2fLKutV3ODxLRzhFpprfbumv4O7LWq04u+9KSf5tC9VKUr8Kprbe/wBUcmOdldtntHhtVK/5H62XMoLsP4lw+t4/KX9HMimelhlMpLHncnHcb3HShhuHv0/g5mrwNdUdTDqkoW3VbMbGcMi2af6jxyuLnz7riaSD5kjvVSJhwqPRfJeVBln7VMx0zSIshJREoejMlk3KcwH1JZUhWhmgJ9AuYGykWqsHJ0JZJoqJoeUoZbIVtOhxkNUkk2Z4u2c/iWu/xi/cxmO612TrdXbZjjkYuXmUkdEnTKnqRcp0hNj4AS3IbCFr1FcvcuMqYA6FoeI+sHfkyacphKKhKww0qNfDuLTxNK24/wDi3t8eR7LRa7HkhzRa6bpvdfB8/kh3DuIzwzUo/KfRo5Ofxpn3Prr4fJuHV+PXauVvwxbvvVL4s4vEdJyu6q+3U6mm4osiUu/deTL1WWEk770cnH7cd1p6Fs5MXnpbppKrRztJqpY5bezXY7OTHT29l8+pxddCps9DjsvTzvIw9e3c0vFYypSXK/PtZvPIKR2+E67mXJLqunqhcnHruMMc99VvmjNym1xVCciXkZytGZoCQ9wv0FTVGsqKU2WmLmyoMtC09y5MU5F8wyO+SCecgyI1+o5I0urOG5G7imXx0+yOdJjwmodWgkwUWmaJRs0YXs2ZbHQuqFQPCnJtXQyWNrqJgmtzbim5dhEzv3BjkaZsnp0xGTSNdAM2GRP3GqRzmq9DRgz3s/hi0bXYnIXJNFUmIzNNqeVp9fNdmej0OqhPdKtuiPJqJo02dwdoy5eKZRtw81wv8erlCLTUlfucHi2Bclrav7N8NVzxtP8A+gZINqtvFs7/AIOfjlwru5bM8XAx9C4ScXa7FQhyuUfJsmVnd9eT8r1Oi1KnBPv3/kLMee4Vq+WXo+p6Kc0/k5c8PXJvjluKi6Mmql1o1pbGPUIMfp34y0VdDGhUjdiFsuIuw4PZjCiyeIsCcLWzubfqZy5SsFs0gEkUHHp7gsYCO083fmKNGk2kmxUNLSfoxun2sdJJgqFdPyJSPmRTkiONg0A2VnwpowSjTOtyGXVYO6GJQ6fU+Y9w7o5lmvR6jsw0o4pj5w7oQxAWl1XI67Hbx6tNV17/ACebyoZpdTy7XsRnxzJrx8tx6adV98vzM+RjdRk5pt+iElY/GWf/AFS4So7vDdZzJJ9V+xwWO0uTllYZY7hY3T07ymTLKwI5r6EbMpjqtfYEmLbLsGzRBdhxBYTQydH6cCznb+ZYaJ5ojKIaGY+iKkQggGJqx/avchAorow6BlkJSqBRCAQkBk6EIMOVl6g4yyD/AEt18RlmQhJFZRPkQg4D4fcvYmTqQgFS5/d8/wAFosgydfRfaOIQyv1pPhYMupCDBbCiQgFTiEIWl//Z"
+                            alt="Johannes Vermeer">
+                    </div>
+                    <h3 class="artist-name">Johannes Vermeer</h3>
+                    <p class="artist-years">1632 - 1675</p>
+                    <p class="artist-bio">The Dutch Golden Age master of light and intimacy, whose quiet domestic scenes
+                        radiate an almost mystical luminosity.</p>
+                </article>
+
+                <article class="artist-card">
+                    <div class="artist-portrait">
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/Salvador_Dal%C3%AD_1939.jpg/800px-Salvador_Dal%C3%AD_1939.jpg"
+                            alt="Salvador Dalí">
+                    </div>
+                    <h3 class="artist-name">Salvador Dalí</h3>
+                    <p class="artist-years">1904 - 1989</p>
+                    <p class="artist-bio">The flamboyant Surrealist whose dreamlike imagery and technical virtuosity
+                        made him one of the 20th century's most iconic artists.</p>
+                </article>
+            </div>
+
+        </div>
+    </section>
+
+    <section id="museums" class="museums">
+        <div class="container">
+            <header class="section-header">
+                <h2 class="section-title">World-renowned Museums</h2>
+                <div class="divider"></div>
+            </header>
+
+            <div class="museums-stack">
+                <article class="museum-banner"
+                    style="background-image: url('https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Louvre_Museum_Wikimedia_Commons.jpg/1280px-Louvre_Museum_Wikimedia_Commons.jpg');">
+                    <div class="museum-overlay"></div>
+                    <div class="museum-content">
+                        <h3 class="museum-name">Louvre Museum</h3>
+                        <p class="museum-location">Paris, France</p>
+                        <p class="museum-tagline">The world's largest art museum and a historic monument of unparalleled
+                            grandeur.</p>
+                    </div>
+                </article>
+
+                <article class="museum-banner"
+                    style="background-image: url('https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/Above_Gotham.jpg/1280px-Above_Gotham.jpg');">
+                    <div class="museum-overlay"></div>
+                    <div class="museum-content">
+                        <h3 class="museum-name">Museum of Modern Art</h3>
+                        <p class="museum-location">New York, USA</p>
+                        <p class="museum-tagline">A beacon of modern and contemporary art, housing over 200,000 works of
+                            artistic excellence.</p>
+                    </div>
+                </article>
+
+                <article class="museum-banner"
+                    style="background-image: url('https://www.mauritshuis.nl/media/qcoboao5/mauritshuis.jpg?width=1200&height=630&quality=70&v=1dc05e206425330');">
+                    <div class="museum-overlay"></div>
+                    <div class="museum-content">
+                        <h3 class="museum-name">Mauritshuis</h3>
+                        <p class="museum-location">The Hague, Netherlands</p>
+                        <p class="museum-tagline">An intimate royal cabinet of Dutch Golden Age masterpieces set in a
+                            17th-century mansion.</p>
+                    </div>
+                </article>
+            </div>
+
+        </div>
+    </section>
+
+    <section id="contact" class="contact">
+        <div class="container">
+            <header class="section-header">
+                <h2 class="section-title">Get in Touch</h2>
+                <div class="divider"></div>
+                <p class="section-subtitle">We'd love to hear from you.</p>
+            </header>
+
+            <form class="contact-form" action="#" method="post">
+                <div class="form-group">
+                    <label for="name" class="form-label">Name</label>
+                    <input type="text" id="name" name="name" class="form-input" placeholder="your full name" required>
+                </div>
+                <div class="form-group">
+                    <label for="email" class="form-label">Email</label>
+                    <input type="email" id="email" name=email class="form-input" placeholder="your@email.com" required>
+                </div>
+                <div class="form-group">
+                    <label for="message" class="form-label">Message</label>
+                    <textarea id="message" name="message" class="form-textarea" placeholder="Share your thoughts"
+                        rows="5" required></textarea>
+                </div>
+                <button type="submit" class="btn-submit">Send Message</button>
+            </form>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <p class="footer-text">&copy; 2026 The Midnight Gallery.</p>
+        </div>
+    </footer>
+
+</body>
+
+</html>
